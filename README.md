@@ -1,3 +1,3 @@
-I enjoy building stuff that tackle real life problems. 
+I enjoy building things that tackle real-life problems.
 
-To see what I’m up to, visit [my personal blog](https://namespaceoddity.com) or feel free to browse my public repositories. 
+To see what I'm up to, visit my [my personal blog](https://namespaceoddity.com) or browse my public repositories.
